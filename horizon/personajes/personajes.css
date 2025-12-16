@@ -1,0 +1,75 @@
+body {
+background: linear-gradient(rgb(0, 174, 255), yellow);
+background-repeat: no-repeat;
+height: 100%;
+background-attachment: fixed;
+max-width: 960px;
+flex-wrap: wrap;
+font-family: sans-serif;
+justify-content: center;
+align-items: center;
+}
+
+.menu .menu1{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    font-family: sans-serif;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
+
+.menu li:hover{
+    color: yellow;
+}
+
+h1{
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.fichas{
+    background: grey;
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 230px;
+}
+
+.fichas p {
+text-align: justify;}
+
+div img{
+    max-width: 230px;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    text-align: center;
+    justify-content: center;
+}
+
+.abajo {
+    max-width: 600px;
+    display: block;
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    font-family: sans-serif;
+    color: grey;
+    margin-top: 30px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    color: yellow;
+}
